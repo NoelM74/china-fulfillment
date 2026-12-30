@@ -15,7 +15,7 @@ audience: shopify
 geo: us
 content_type: blog_post
 author: Noel Murphy
-last_updated: 2026-10-03
+last_updated: 2026-12-30
 images:
   hero: /images/blog/section-301-forced-labor-tariff-china-2026.webp
   hero_alt: "A warehouse worker in Shenzhen checking the country of origin marking on a carton against the commercial invoice before it ships to the United States"
@@ -44,7 +44,7 @@ og_image: /images/blog/section-301-forced-labor-tariff-china-2026.webp
     }
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.china-fulfillment.com/section-301-forced-labor-tariff-china-2026.html"
@@ -94,7 +94,7 @@ og_image: /images/blog/section-301-forced-labor-tariff-china-2026.webp
       "name": "Is the forced labor tariff being challenged in court?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A three-judge panel of the US Court of International Trade heard arguments on 30 September 2026 from small businesses and a coalition of 25 states, who argue USTR exceeded its authority and seek removal of the tariffs and refunds. The Department of Justice is defending the action. There is no ruling yet, and any decision may be appealed."
+        "text": "Yes. A three-judge panel of the US Court of International Trade heard arguments on 30 September 2026 from small businesses and a coalition of 25 states, who argue USTR exceeded its authority and seek removal of the tariffs and refunds. The Department of Justice is defending the action. We had found no report of a ruling as at mid-December 2026, and any decision may be appealed."
       }
     },
     {
@@ -185,7 +185,7 @@ On **30 September 2026**, a three-judge panel of the US Court of International T
 
 Their argument, broadly, is that USTR imposed a near-universal tariff without the country-specific findings and reasoned explanation that Section 301 requires, and used forced labor as a pretext. They are asking for the tariffs to be removed and for **refunds**. The Department of Justice argues the action is consistent with the text and purpose of the statute.
 
-There is no ruling yet. Whichever way it goes, an appeal is likely, so do not reprice on the assumption of a quick win.
+We had found no report of a ruling as at mid-December 2026. Whichever way it goes, an appeal is likely, so do not reprice on the assumption of a quick win.
 
 What you can do is make sure that if refunds ever become available, you are in a position to claim them:
 
@@ -193,6 +193,12 @@ What you can do is make sure that if refunds ever become available, you are in a
 - **Ask your customs broker now** whether you need to take any step to keep a refund claim open, such as watching liquidation dates on your entries
 
 That second point is a question for a licensed broker or trade attorney, not something to guess at. The cost of asking is one email. The cost of finding out later that a deadline passed is the refund.
+
+## A new proposal: up to 20%
+
+On **3 December 2026** the US Trade Representative proposed a further Section 301 action on China, over manufacturing overcapacity. It would apply tariffs of **up to 20%** to most goods from China, **net of the 12.5% forced labor duty**. In other words, it would raise this layer from 12.5% to as much as 20%, not add 20% on top. Goods in the notice's Annex A would face up to 10%.
+
+It is a proposal, not a duty in force. Comments close on 5 January 2027 and hearings begin on 25 January. Our post on the [China tariff rate in 2027](china-tariff-rate-2027.html) works through what it would add per order.
 
 ## Origin is not where it ships from
 
@@ -216,8 +222,8 @@ What we do is keep the information that leaves our warehouse accurate: the HTS c
 
 Your duty on Chinese goods rose 2.5 points on 24 July and moved onto a legal footing with no expiry date. It now stacks on everything you were already paying.
 
-It may not last. A federal court heard the case three days ago, and refunds are on the table. But "may not last" is not a pricing strategy. Price for the tariff you pay today, check whether your codes are exempt, and keep every entry record as if you will need it, because you might.
+It may not last. A federal court heard the case on 30 September 2026, and refunds are on the table. But "may not last" is not a pricing strategy. Price for the tariff you pay today, check whether your codes are exempt, and keep every entry record as if you will need it, because you might.
 
 If you want a second look at how your products are classified and what that means for your landed cost, [talk to us](Contact-Us.html).
 
-Rates, exemptions and the status of the court case are current as at 3 October 2026. US tariff policy has changed repeatedly this year and a ruling could change it again, so confirm the position before relying on it.
+Rates, the court case and the [proposed duty](https://public-inspection.federalregister.gov/2026-24549.pdf) are current as at 30 December 2026; the exemption list was checked on 3 October 2026. US tariff policy has changed repeatedly this year and a ruling could change it again, so confirm the position before relying on it.

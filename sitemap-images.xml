@@ -1233,4 +1233,44 @@
       <image:title>A freight train carrying shipping containers at a terminal near Hamburg, the kind of rail service that brings cargo from China to Germany</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/china-tariff-rate-2027.html</loc>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/china-tariff-rate-2027.webp</image:loc>
+      <image:title>A container ship unloading under cranes at the Port of Long Beach in California, where goods from China enter the United States</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/infographic-china-tariff-rate-2027.webp</image:loc>
+      <image:title>US duty on a 40 dollar product from China in January 2027, assuming a 0% MFN rate: 5 dollars if it is on no China list, 8 dollars on List 4A and 15 dollars on Lists 1 to 3. If the proposed 20% rate is adopted in full, those become 8, 11 and 18 dollars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/shipping-from-china-to-uk-2027.html</loc>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/shipping-from-china-to-uk-2027.webp</image:loc>
+      <image:title>A port worker in waterproofs securing stacked shipping containers in the rain, the sea leg of moving bulk stock from China to the UK</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/infographic-uk-135-ddp.webp</image:loc>
+      <image:title>How the UK £135 rule works with DDP: VAT charged at the point of sale for consignments of £135 or less, VAT and duty settled at the border above £135, so the UK customer pays nothing on delivery</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/shipping-from-china-to-australia-2027.html</loc>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/shipping-from-china-to-australia-2027.webp</image:loc>
+      <image:title>Container cranes and stacked shipping containers at a terminal in Docklands, Melbourne, a main gateway for goods shipped from China to Australia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/infographic-australia-gst-threshold.webp</image:loc>
+      <image:title>How Australia&#x27;s A$1,000 GST threshold works: at or under A$1,000 a GST-registered seller charges 10% GST at checkout with no duty; above A$1,000 GST and duty are assessed at the border</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/kickstarter-pledge-manager-vs-backerkit.html</loc>
+    <image:image>
+      <image:loc>https://www.china-fulfillment.com/images/blog/kickstarter-pledge-manager-vs-backerkit.webp</image:loc>
+      <image:title>Players&#x27; hands placing coloured tiles during a board game, the kind of multi-part reward a pledge manager and a fulfilment warehouse have to get right</image:title>
+    </image:image>
+  </url>
 </urlset>

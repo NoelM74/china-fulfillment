@@ -181,7 +181,7 @@
   <!-- ═══ BLOG INDEX + ARTICLES ═══ -->
   <url>
     <loc>https://www.china-fulfillment.com/blog.html</loc>
-    <lastmod>2026-03-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -517,7 +517,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/section-301-forced-labor-tariff-china-2026.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -537,7 +537,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/importer-of-record-china-fulfillment-2026.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -607,7 +607,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/china-to-uk-fulfilment-shopify.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -637,7 +637,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/china-to-australia-fulfillment-2026.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -867,7 +867,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/kickstarter-indiegogo-shipping-duties-2027.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -957,7 +957,7 @@
   </url>
   <url>
     <loc>https://www.china-fulfillment.com/us-import-changes-january-2027-china-sellers.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1004,5 +1004,29 @@
       <image:loc>https://www.china-fulfillment.com/images/blog/shipping-from-china-to-germany-2027.webp</image:loc>
       <image:title>A freight train carrying shipping containers at a terminal near Hamburg, the kind of rail service that brings cargo from China to Germany</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/china-tariff-rate-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/shipping-from-china-to-uk-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/shipping-from-china-to-australia-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.china-fulfillment.com/kickstarter-pledge-manager-vs-backerkit.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
