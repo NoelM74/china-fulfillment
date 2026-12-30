@@ -106,6 +106,33 @@ og_image: /images/blog/shipping-from-china-to-australia-2027.webp
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.china-fulfillment.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.china-fulfillment.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shipping from China to Australia in 2027: Delivery Times, Costs, GST and Duty",
+      "item": "https://www.china-fulfillment.com/shipping-from-china-to-australia-2027.html"
+    }
+  ]
+}
+</script>
+
 # Shipping from China to Australia in 2027: Delivery Times, Costs, GST and Duty
 
 ![Container cranes and stacked shipping containers at a terminal in Docklands, Melbourne, a main gateway for goods shipped from China to Australia](/images/blog/shipping-from-china-to-australia-2027.webp)
@@ -127,7 +154,7 @@ This post covers delivery times, what drives the cost and what each order pays. 
 
 These are typical times, not guarantees. Remote addresses take longer than Sydney, Melbourne or Brisbane, so set a longer promise for regional postcodes.
 
-## What does it cost?
+## How much does shipping from China to Australia cost?
 
 For a D2C parcel, four things set the price:
 

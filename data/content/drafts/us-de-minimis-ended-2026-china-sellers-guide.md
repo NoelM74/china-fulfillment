@@ -125,7 +125,7 @@ The headline takeaway from US Customs and Border Protection is simple: a shipmen
 Three layers stack on every Chinese-made parcel:
 
 1. **The base HS duty**, the normal Harmonized System rate for the product, often in the low single digits but anywhere from 0% to over 30% depending on the category.
-2. **Section 301 tariffs**, the China-specific tariffs, commonly 25% on Lists 1 to 3 and 7.5% on List 4A, with higher rates on targeted sectors.
+2. **Section 301 tariffs**, the China-specific tariffs, commonly 25% on Lists 1 to 3 and 7.5% on List 4A, with higher rates on targeted sectors. Our post on the [China tariff rate in 2027](/china-tariff-rate-2027.html) has worked examples.
 3. **The across-the-board surcharge** in force at the time of entry.
 
 As of mid-2026, a typical consumer good made in China lands around a 35% combined rate. Be careful with that figure: the top layer has changed repeatedly. The "reciprocal" tariffs introduced in 2025 were restructured into a flat surcharge in early 2026, and that surcharge has its own expiry on the calendar. Tariff policy in this corridor has moved several times a year. Never hard-code a rate. Classify each SKU and confirm the live duty for that HS code before you set a price. Our [tariff and customs team](/tariff-management-china.html) does this classification at the source, and our [2026 landed-cost guide](/news-import-duties-tariffs-landed-cost-china-2026.html) walks through the full calculation.

@@ -106,6 +106,33 @@ og_image: /images/blog/shipping-from-china-to-uk-2027.webp
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.china-fulfillment.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.china-fulfillment.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shipping from China to the UK in 2027: Delivery Times, Costs and Customs Charges",
+      "item": "https://www.china-fulfillment.com/shipping-from-china-to-uk-2027.html"
+    }
+  ]
+}
+</script>
+
 # Shipping from China to the UK in 2027: Delivery Times, Costs and Customs Charges
 
 ![A port worker in waterproofs securing stacked shipping containers in the rain, the sea leg of moving bulk stock from China to the UK](/images/blog/shipping-from-china-to-uk-2027.webp)
@@ -129,7 +156,7 @@ These are typical times, not guarantees. Peak season and customs checks add days
 
 **Buying from a marketplace is different.** Many people asking how long delivery from China takes have ordered from AliExpress, Temu or DHgate. Those times depend on the seller's own dispatch time and the service they chose. If you hold stock in a warehouse in China, the order can be packed as soon as it comes in, and you choose the service.
 
-## What does it cost?
+## How much does shipping from China to the UK cost?
 
 For a D2C parcel, four things set the price:
 

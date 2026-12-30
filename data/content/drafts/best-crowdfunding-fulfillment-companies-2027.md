@@ -131,7 +131,7 @@ Most crowdfunded products are made in China, which is why China-based fulfillmen
 
 ## Pledge managers are not fulfillment
 
-A pledge manager, such as BackerKit, PledgeBox or Kickstarter's own pledge manager, collects backer addresses, reward choices and add-ons. A fulfillment company stores the stock, assembles each backer's reward and ships it. You need both, and the fulfillment company should be able to import the pledge manager's export directly. We take CSV exports from BackerKit, PledgeManager, PledgeBox and Kickstarter.
+A pledge manager, such as BackerKit, PledgeBox or Kickstarter's own pledge manager, collects backer addresses, reward choices and add-ons. A fulfillment company stores the stock, assembles each backer's reward and ships it. You need both (we compare the fees in [Kickstarter Pledge Manager vs BackerKit](kickstarter-pledge-manager-vs-backerkit.html)), and the fulfillment company should be able to import the pledge manager's export directly. We take CSV exports from BackerKit, PledgeManager, PledgeBox and Kickstarter.
 
 ## The companies, by what they are built for
 

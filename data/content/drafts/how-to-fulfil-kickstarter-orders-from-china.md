@@ -191,7 +191,7 @@ If there are defects, you catch them now, while the goods are still in China, cl
 
 ### Step 3: Import your backer survey data
 
-Once your campaign ends, you collect backer addresses through a survey tool like BackerKit, PledgeBox, or Kickstarter's built-in survey. This gives you a spreadsheet of every backer's name, address, reward tier, and add-ons.
+Once your campaign ends, you collect backer addresses through a survey tool like BackerKit, PledgeBox, or Kickstarter's built-in survey. This gives you a spreadsheet of every backer's name, address, reward tier, and add-ons. Our comparison of [Kickstarter's Pledge Manager and BackerKit](/kickstarter-pledge-manager-vs-backerkit.html) covers the fees and what your warehouse needs from the export.
 
 The fulfilment centre needs this data in a structured format, typically a CSV file with standardised columns for name, address lines, city, state/province, postal code, country, and the SKUs and quantities for each order.
 

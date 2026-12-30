@@ -319,9 +319,9 @@ Approved by Noel, 30 December 2026: fix the outdated posts and publish four new 
 | `china-tariff-rate-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/china-tariff-rate-2027) | `china-tariff-rate-2027.webp` + `-760w` `-1140w` `-1520w`, `infographic-china-tariff-rate-2027.webp` + `-600w` `-900w` |
 | `shipping-from-china-to-uk-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/shipping-from-china-to-uk-2027) | `shipping-from-china-to-uk-2027.webp` + `-760w` `-1140w` `-1520w` |
 | `shipping-from-china-to-australia-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/shipping-from-china-to-australia-2027) | `shipping-from-china-to-australia-2027.webp` + `-760w` `-1140w` `-1520w` |
-| `kickstarter-pledge-manager-vs-backerkit.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/kickstarter-pledge-manager-vs-backerkit) | `kickstarter-pledge-manager-vs-backerkit.webp` + `-760w` `-1140w` `-1520w` |
+| `kickstarter-pledge-manager-vs-backerkit.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/kickstarter-pledge-manager-vs-backerkit) | `kickstarter-pledge-manager-vs-backerkit.webp` + `-760w` `-1140w` `-1520w`, `infographic-pledge-manager-fees-2027.webp` + `-600w` `-900w` |
 
-That is 19 image files. Sources are in `IMAGE-BRIEFS-tier16-january-2027.md`. The UK and Australia posts also use two infographics that are already live.
+That is 22 image files. Sources are in `IMAGE-BRIEFS-tier16-january-2027.md`. The UK and Australia posts also use two infographics that are already live.
 
 **What changed on the updated pages:**
 - **January import changes.** The US-China truce now runs to 10 July 2027, not 10 January. CBP warns first and rejects entries under the foreign importer rule from 6 May 2027. Adds the 9 January exclusion expiry and the proposed duty.
@@ -330,12 +330,14 @@ That is 19 image files. Sources are in `IMAGE-BRIEFS-tier16-january-2027.md`. Th
 - **Australia fulfilment and Kickstarter shipping.** One new link each.
 
 Then:
-- [ ] Re-copy the six updated pages, then publish the four new ones. Keep both `application/ld+json` blocks in each.
+- [ ] Re-copy the six updated pages, then publish the four new ones. Keep every `application/ld+json` block (the new posts have three) in each.
 - [ ] Add the four blog cards to the live blog page (search `blog.html` for each file name).
 - [ ] Add the four URLs to the live sitemap, re-upload `sitemap-images.xml` and `llms.txt`.
 - [ ] Refresh the Alibaba Cloud CDN for every changed URL and for `/sitemap.xml`.
 - [ ] "Keep reading" blocks changed on three more posts (`eu-de-minimis-2026-customs-duty-guide`, `shipping-batteries-electronics-from-china-2026`, `tariff-engineering-legal-line-2026`). Re-copy when you next update them.
 - [ ] Request indexing for the four new URLs in Google Search Console and Bing Webmaster Tools.
+- [ ] New links to these posts were added in seven older posts: `us-de-minimis-ended-2026-china-sellers-guide`, `shipping-d2c-orders-china-to-us-2027`, `china-to-us-fulfillment-2027`, `valentines-day-2027-shipping-deadlines-from-china`, `chinese-new-year-2027-shipping-deadlines`, `how-to-fulfil-kickstarter-orders-from-china`, `best-crowdfunding-fulfillment-companies-2027`. Re-copy them.
+- [ ] In Search Console, check that the site is included in Google's Search generative AI features.
 - [ ] **After 9 January:** check whether the US extended the 178 exclusions, and update the tariff and January posts.
 
 ---
@@ -343,6 +345,6 @@ Then:
 ## Quick check after publishing
 
 - Open each new URL on a phone. The hero and infographic should load, and nothing should run off the side of the screen.
-- Paste one new URL into https://search.google.com/test/rich-results. It should find the Article and FAQ data.
+- Paste one new URL into https://search.google.com/test/rich-results. It should find the Article data, and Breadcrumbs where the page has them. Google stopped showing FAQ results on 7 May 2026, so FAQ data no longer appears in this test. Keep it: the questions still help readers and other AI tools.
 
 Image briefs and style guide, for reference: `IMAGE-BRIEFS-tier10.md`, `IMAGE-BRIEFS-tier12-november-2026.md`, `IMAGE-BRIEFS-tier13-december-2026.md`, `IMAGE-STYLE-GUIDE.md`.

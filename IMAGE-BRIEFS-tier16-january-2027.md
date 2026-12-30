@@ -1,6 +1,6 @@
 # Image record: Tier 16 / January 2027 posts
 
-**Heroes for the China tariff rate, UK, Australia and pledge manager posts, plus one new infographic. No AI-generated images in this batch.**
+**Heroes for the China tariff rate, UK, Australia and pledge manager posts, plus two new infographics. No AI-generated images in this batch.**
 
 > **Status: complete.** Installed 30 December 2026. Heroes are free stock photographs from Pexels.
 
@@ -22,6 +22,7 @@
 ## Infographics
 
 - **New:** `infographic-china-tariff-rate-2027.webp` (+ `-600w`, `-900w`), built from `scripts/infographics/2026-11/make_infographics.py`, item 11.
+- **New:** `infographic-pledge-manager-fees-2027.webp` (+ `-600w`, `-900w`), item 12 in the same script.
 - **Reused:** `infographic-uk-135-ddp.webp` and `infographic-australia-gst-threshold.webp`.
 
 ## Shot list: real photos to replace stock
