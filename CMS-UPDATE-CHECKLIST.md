@@ -306,7 +306,7 @@ Then:
 
 Approved by Noel, 30 December 2026: fix the outdated posts and publish four new ones. **Do the corrections first**: the live January calendar gives a truce end date that has changed. Copy them the same way as section 1.
 
-> **WhatsApp number.** The repo pages still carry the old number `353871187806`. The live site uses `8613316877725`. Replace every one before publishing.
+> **WhatsApp number.** Every repo page now links to `https://wa.me/8613316877725`, the same number as the live site (changed 30 December 2026). If you copied a page before then, copy it again or change the number by hand.
 
 | Page (repo file = live URL) | Preview | Images to upload from `images/blog/` |
 |---|---|---|
