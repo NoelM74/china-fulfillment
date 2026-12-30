@@ -70,6 +70,7 @@ Recorded as Noel decided them, with dates where known.
 - Amazon SPN service provider: **current** (confirmed 8 Oct 2026).
 - AAAA rating: keep the About page wording ("stick with - AAAA rating the 'highest rating'"). New content does not call it "highest".
 - Contact email on the site: **support@china-fulfillment.com**.
+- WhatsApp on the site: **8613316877725** (`https://wa.me/8613316877725`; Noel, 30 Dec 2026). It replaced the old Irish number on every repo page.
 - Delivery times: **6–10 days to the US, 5–8 days to the UK, 6–14 days to the EU**, **9–12 days to Canada, 8–12 days to Australia** (standard; Noel, 26 Nov 2026: "cnada 9-12 days - australia - 8-12 days").
 
 **Christmas 2026 dispatch cut-offs** (Noel, 24 Oct 2026): "australia 7 december -- canada 9th december germany 9th rest of eu 5th". US Wed 9 Dec, UK Fri 11 Dec and express Tue 15 Dec were proposed and not changed. Rest of EU 5 December is a Saturday. Used in `christmas-2026-shipping-deadlines-from-china` and its infographic. Warehouse over Christmas (Noel, 24 Oct 2026): "Its china - there are no christmas holidays". No daily dispatch cut-off time and no per-country list beyond the main markets (Noel, 28 Oct 2026): "we ship to over 190 countries with over 50 carriers - so it would be impossible to give all the details - bes is to say contact us if you need exact counry and services cut off dates". The post says to contact us for exact cut-offs for other countries and services.
