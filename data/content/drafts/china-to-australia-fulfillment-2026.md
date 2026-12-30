@@ -14,7 +14,7 @@ audience: shopify
 geo: au
 content_type: blog_post
 author: Noel Murphy
-last_updated: 2026-08-19
+last_updated: 2026-12-30
 images:
   hero: /images/blog/china-to-australia-fulfillment-2026.webp
   hero_alt: "Parcels shipped DDP from a Shenzhen warehouse to Australian customers with GST collected at checkout in 2026"
@@ -43,7 +43,7 @@ og_image: /images/blog/china-to-australia-fulfillment-2026.webp
     }
   },
   "datePublished": "2026-08-19",
-  "dateModified": "2026-08-19",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.china-fulfillment.com/china-to-australia-fulfillment-2026.html"
@@ -134,7 +134,7 @@ Even with GST handled at checkout, [DDP](/ddp-shipping-from-china-explained-2026
 
 ## Delivery from Shenzhen: one of the faster long lanes
 
-Australia's geography works in your favour. From a [Shenzhen warehouse](/ecommerce-fulfillment.html):
+Australia's geography works in your favour. From a [Shenzhen warehouse](/ecommerce-fulfillment.html), with more detail in our post on [shipping from China to Australia in 2027](/shipping-from-china-to-australia-2027.html):
 
 - **Express courier**, about 4-7 days to the customer's door, DDP.
 - **Air freight**, roughly 5-10 days plus clearance, for faster bulk movements.

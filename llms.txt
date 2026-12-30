@@ -69,6 +69,7 @@ What we do not do: we are not the importer of record by default. Import duties, 
 
 - [Who Is the Importer of Record? US, EU and UK](https://www.china-fulfillment.com/importer-of-record-china-fulfillment-2026.html)
 - [Section 301 Forced Labor Tariff: 12.5% on China](https://www.china-fulfillment.com/section-301-forced-labor-tariff-china-2026.html)
+- [China Tariff Rate, January 2027](https://www.china-fulfillment.com/china-tariff-rate-2027.html): the three duty layers on goods from China, worked examples, the proposed rate of up to 20% and the truce to July 2027.
 - [IEEPA Tariff Refunds for D2C and Crowdfunding Sellers](https://www.china-fulfillment.com/ieepa-tariff-refunds-china-sellers-2026.html): CBP's CAPE refunds go to the importer of record; what that means for DDP parcels, courier shipments and Kickstarter rewards.
 - [EU Customs Reform: Importer for Distance Sales](https://www.china-fulfillment.com/eu-customs-reform-importer-distance-sales-2026.html)
 - [US De Minimis Is Gone: Guide for Sellers](https://www.china-fulfillment.com/us-de-minimis-ended-2026-china-sellers-guide.html)
@@ -112,6 +113,8 @@ What we do not do: we are not the importer of record by default. Import duties, 
 - [Shipping from China to Germany (2027)](https://www.china-fulfillment.com/shipping-from-china-to-germany-2027.html): express, standard DDP, air, rail, truck and sea times and dated reference rates, EU fees, VAT and LUCID.
 - [China to Canada Fulfilment](https://www.china-fulfillment.com/china-to-canada-fulfillment-2026.html)
 - [Shipping from China to Canada (2027)](https://www.china-fulfillment.com/shipping-from-china-to-canada-2027.html): delivery times by method, the CAD$20 threshold, GST and HST, CARM and DDP.
+- [Shipping from China to the UK (2027)](https://www.china-fulfillment.com/shipping-from-china-to-uk-2027.html): delivery times by method, reference cost per kg, the £135 VAT and duty rule, and the end of the duty relief by October 2028.
+- [Shipping from China to Australia (2027)](https://www.china-fulfillment.com/shipping-from-china-to-australia-2027.html): delivery times by method, GST at A$1,000, border charges, ChAFTA and biosecurity.
 - [China to Australia Fulfilment](https://www.china-fulfillment.com/china-to-australia-fulfillment-2026.html)
 - [China to Japan Fulfilment](https://www.china-fulfillment.com/china-to-japan-fulfillment-2026.html)
 - [Middle East Fulfilment from China](https://www.china-fulfillment.com/middle-east-fulfillment-from-china-2026.html)
@@ -122,6 +125,7 @@ What we do not do: we are not the importer of record by default. Import duties, 
 - [Kickstarter Rewards from China](https://www.china-fulfillment.com/how-to-fulfil-kickstarter-orders-from-china.html)
 - [Crowdfunding Fulfillment: Kickstarter and Indiegogo](https://www.china-fulfillment.com/crowdfunding-fulfillment-kickstarter-indiegogo-china.html)
 - [Kickstarter and Indiegogo Shipping in 2027](https://www.china-fulfillment.com/kickstarter-indiegogo-shipping-duties-2027.html): pricing shipping, duties and tariffs into a campaign, Kickstarter's Pledge Manager and Tariff Manager, and shipping DDP from China.
+- [Kickstarter Pledge Manager vs BackerKit (2027)](https://www.china-fulfillment.com/kickstarter-pledge-manager-vs-backerkit.html): fees, VAT, tariff tools and the data a fulfilment warehouse needs, with PledgeBox.
 - [Subscription Box Fulfilment from China](https://www.china-fulfillment.com/subscription-box-fulfillment-from-china-2026.html)
 - [Apparel and Fashion Brands](https://www.china-fulfillment.com/apparel-fashion-fulfillment-from-china-2026.html)
 - [Beauty and Skincare Brands (US)](https://www.china-fulfillment.com/china-to-us-fulfilment-beauty-skincare-brands.html)

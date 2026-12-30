@@ -283,3 +283,20 @@ The comparisons follow `best-china-3pl-companies-2026`: each provider's own clai
 **January 2027 title refresh (approved by Noel, 8 November 2026: "Refresh titles in January").** In the first week of January, for each evergreen post with "2026" in its title: re-check the facts, then change "2026" to "2027" in `title`, `seo_title`, the H1 and the Article `headline`, and set `last_updated` and `dateModified`. **Keep the URLs**: changing a slug would throw away its rankings. Leave dated posts alone (`christmas-2026-…`, `us-de-minimis-ended-2026-…`, `ieepa-tariff-refunds-…`, the Q4 2026 peak post).
 
 Evergreen posts to refresh: `amazon-fba-direct-vs-us-3pl-first-2026`, `amazon-fba-inbound-placement-fees-2026`, `apparel-fashion-fulfillment-from-china-2026`, `best-china-3pl-companies-2026`, `china-fulfillment-cost-pricing-2026`, `china-fulfillment-supplements-nutraceutical-brands`, `china-to-australia-fulfillment-2026`, `china-to-canada-fulfillment-2026`, `china-to-germany-fulfillment-2026`, `china-to-japan-fulfillment-2026`, `china-to-uk-fulfilment-shopify`, `china-to-us-fulfilment-beauty-skincare-brands`, `china-us-hybrid-fulfillment-model-2026`, `ddp-shipping-from-china-explained-2026`, `dim-weight-packaging-optimisation-2026`, `direct-from-china-d2c-vs-us-3pl-2026`, `ecommerce-returns-fulfilling-from-china-2026`, `epr-ppwr-eu-packaging-compliance-2026`, `eu-de-minimis-2026-customs-duty-guide`, `how-to-fulfil-kickstarter-orders-from-china`, `incoterms-china-imports-exw-fob-cif-ddp`, `middle-east-fulfillment-from-china-2026`, `product-compliance-importing-from-china-2026`, `shipping-batteries-electronics-from-china-2026`, `tiktok-shop-fulfillment-from-china-2026`, `walmart-wfs-fulfillment-from-china-2026`, plus the hand-built `news-*` posts with 2026 in the title.
+
+---
+
+## 12. January 2027 round (30 December 2026)
+
+Demand checked with Google autocomplete (US, UK and AU), which shows that a phrase is searched but gives no volumes.
+
+| Post | Target query |
+|---|---|
+| `china-tariff-rate-2027` | china tariff rate (today, 2027, calculator) |
+| `shipping-from-china-to-uk-2027` | shipping from china to uk |
+| `shipping-from-china-to-australia-2027` | shipping from china to australia |
+| `kickstarter-pledge-manager-vs-backerkit` | kickstarter pledge manager vs backerkit |
+
+Dropped by Noel: a foreign importer of record post. Still approved, not built: Amazon FBA 2027 fees (few autocomplete suggestions, many competing articles).
+
+**Dates to recheck:** 9 January (178 Section 301 exclusions), 25 January (hearings on the proposed duty), 6 May (CBP rejections), 10 July (truce).

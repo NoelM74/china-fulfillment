@@ -14,7 +14,7 @@ audience: shopify
 geo: uk
 content_type: blog_post
 author: Noel Murphy
-last_updated: 2026-08-13
+last_updated: 2026-12-30
 images:
   hero: /images/blog/china-to-uk-fulfilment-shopify.webp
   hero_alt: "Parcels shipped DDP from a Shenzhen warehouse to UK customers clearing customs with VAT and duty prepaid in 2026"
@@ -43,7 +43,7 @@ og_image: /images/blog/china-to-uk-fulfilment-shopify.webp
     }
   },
   "datePublished": "2026-08-13",
-  "dateModified": "2026-08-13",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.china-fulfillment.com/china-to-uk-fulfilment-shopify.html"
@@ -69,7 +69,7 @@ og_image: /images/blog/china-to-uk-fulfilment-shopify.webp
       "name": "How does the UK £135 VAT rule work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The £135 figure is the dividing line for how UK VAT is collected on goods located outside the UK at the point of sale. At or below £135, UK VAT (currently 20%) is charged at the point of sale by the seller or the marketplace, and no customs duty applies under the current low-value relief. Above £135, VAT and any duty are collected at the border on import. Note that the government has said it will remove the low-value customs duty relief by 2029, so the duty-free treatment of sub-£135 goods is time-limited."
+        "text": "The £135 figure is the dividing line for how UK VAT is collected on goods located outside the UK at the point of sale. At or below £135, UK VAT (currently 20%) is charged at the point of sale by the seller or the marketplace, and no customs duty applies under the current low-value relief. Above £135, VAT and any duty are collected at the border on import. Note that the government will remove the low-value customs duty relief by October 2028 at the latest, so the duty-free treatment of sub-£135 goods is time-limited."
       }
     },
     {
@@ -118,7 +118,7 @@ Since the UK left the EU VAT system, one number governs how tax is collected on 
 
 **Above £135.** VAT and any customs duty are collected at the border on import, not at checkout. Someone has to pay that on the way in, and if you have not arranged it, the courier fronts it to HMRC and then bills your customer, usually with an admin fee on top.
 
-One forward-looking note: at the Autumn Budget 2025 the government said it will remove the low-value customs duty relief by 2029, to level the field for UK retailers. The VAT treatment is expected to hold in the near term, but the duty-free status of sub-£135 goods is on a clock. (Tax rules change; confirm your current obligations with a UK adviser.)
+One forward-looking note: the government is removing the low-value customs duty relief. It first said by March 2029, and its [policy paper](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), updated on 28 October 2026, now says **by October 2028 at the latest**. The VAT treatment is expected to hold in the near term, but the duty-free status of sub-£135 goods is on a clock. (Tax rules change; confirm your current obligations with a UK adviser.)
 
 ## Do you need a UK VAT number?
 
@@ -135,6 +135,8 @@ Under DDP, we cover export clearance from China, freight, UK import clearance, a
 ![How the UK £135 rule and DDP work together: VAT charged at point of sale for consignments at or under £135, VAT and duty settled at the border above £135, all prepaid under DDP so the UK customer pays nothing on delivery](/images/blog/infographic-uk-135-ddp.webp)
 
 ## What delivery from Shenzhen looks like
+
+For times and costs by method, see our post on [shipping from China to the UK in 2027](/shipping-from-china-to-uk-2027.html).
 
 Speed into the UK from China is better than most sellers expect.
 

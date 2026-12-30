@@ -302,6 +302,42 @@ Then:
 - [ ] The "Keep reading" blocks on six other posts now link to the new pages. Re-copy them when you next update those pages.
 - [ ] Request indexing for the three new URLs in Google Search Console and Bing Webmaster Tools.
 
+## 22. January 2027 posts and corrections (30 December 2026)
+
+Approved by Noel, 30 December 2026: fix the outdated posts and publish four new ones. **Do the corrections first**: the live January calendar gives a truce end date that has changed. Copy them the same way as section 1.
+
+> **WhatsApp number.** The repo pages still carry the old number `353871187806`. The live site uses `8613316877725`. Replace every one before publishing.
+
+| Page (repo file = live URL) | Preview | Images to upload from `images/blog/` |
+|---|---|---|
+| `us-import-changes-january-2027-china-sellers.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/us-import-changes-january-2027-china-sellers) | none |
+| `section-301-forced-labor-tariff-china-2026.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/section-301-forced-labor-tariff-china-2026) | none |
+| `china-to-uk-fulfilment-shopify.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/china-to-uk-fulfilment-shopify) | none |
+| `importer-of-record-china-fulfillment-2026.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/importer-of-record-china-fulfillment-2026) | none |
+| `china-to-australia-fulfillment-2026.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/china-to-australia-fulfillment-2026) | none |
+| `kickstarter-indiegogo-shipping-duties-2027.html` (updated) | [dev](https://china-fulfillment.borufashions.workers.dev/kickstarter-indiegogo-shipping-duties-2027) | none |
+| `china-tariff-rate-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/china-tariff-rate-2027) | `china-tariff-rate-2027.webp` + `-760w` `-1140w` `-1520w`, `infographic-china-tariff-rate-2027.webp` + `-600w` `-900w` |
+| `shipping-from-china-to-uk-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/shipping-from-china-to-uk-2027) | `shipping-from-china-to-uk-2027.webp` + `-760w` `-1140w` `-1520w` |
+| `shipping-from-china-to-australia-2027.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/shipping-from-china-to-australia-2027) | `shipping-from-china-to-australia-2027.webp` + `-760w` `-1140w` `-1520w` |
+| `kickstarter-pledge-manager-vs-backerkit.html` (new) | [dev](https://china-fulfillment.borufashions.workers.dev/kickstarter-pledge-manager-vs-backerkit) | `kickstarter-pledge-manager-vs-backerkit.webp` + `-760w` `-1140w` `-1520w` |
+
+That is 19 image files. Sources are in `IMAGE-BRIEFS-tier16-january-2027.md`. The UK and Australia posts also use two infographics that are already live.
+
+**What changed on the updated pages:**
+- **January import changes.** The US-China truce now runs to 10 July 2027, not 10 January. CBP warns first and rejects entries under the foreign importer rule from 6 May 2027. Adds the 9 January exclusion expiry and the proposed duty.
+- **12.5% tariff post.** Adds the 3 December proposal of up to 20% and the court status as at mid-December.
+- **UK fulfilment and importer of record.** The £135 duty relief ends by October 2028, not March 2029.
+- **Australia fulfilment and Kickstarter shipping.** One new link each.
+
+Then:
+- [ ] Re-copy the six updated pages, then publish the four new ones. Keep both `application/ld+json` blocks in each.
+- [ ] Add the four blog cards to the live blog page (search `blog.html` for each file name).
+- [ ] Add the four URLs to the live sitemap, re-upload `sitemap-images.xml` and `llms.txt`.
+- [ ] Refresh the Alibaba Cloud CDN for every changed URL and for `/sitemap.xml`.
+- [ ] "Keep reading" blocks changed on three more posts (`eu-de-minimis-2026-customs-duty-guide`, `shipping-batteries-electronics-from-china-2026`, `tariff-engineering-legal-line-2026`). Re-copy when you next update them.
+- [ ] Request indexing for the four new URLs in Google Search Console and Bing Webmaster Tools.
+- [ ] **After 9 January:** check whether the US extended the 178 exclusions, and update the tariff and January posts.
+
 ---
 
 ## Quick check after publishing

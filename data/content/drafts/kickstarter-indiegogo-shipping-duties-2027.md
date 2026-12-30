@@ -15,7 +15,7 @@ audience: crowdfunding
 geo: global
 content_type: blog_post
 author: Noel Murphy
-last_updated: 2026-10-24
+last_updated: 2026-12-30
 images:
   hero: /images/blog/kickstarter-indiegogo-shipping-duties-2027.webp
   hero_alt: "A creator at a desk with a laptop and an order list, closing a labelled shipping box, the moment each reward's shipping and duty cost has to be right"
@@ -44,7 +44,7 @@ og_image: /images/blog/kickstarter-indiegogo-shipping-duties-2027.webp
     }
   },
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.china-fulfillment.com/kickstarter-indiegogo-shipping-duties-2027.html"
@@ -175,6 +175,8 @@ Two practical points on the other lines. Dimensional weight decides many courier
 **Taxes.** Kickstarter says its Pledge Manager calculates, collects and remits item-level US sales tax and EU and UK VAT, and since April 2026 you can choose whether Kickstarter collects and remits VAT for you. If it does, ask how that VAT is shown on the shipping paperwork, so EU parcels are not charged VAT a second time at import.
 
 **Tariff Manager.** Launched in April 2025 inside the Pledge Manager, it lets creators add **per-item surcharges for backers with US shipping addresses**. You request access through a banner in the Pledge Manager, and the surcharge shows as a separate line on the backer's payment page. It is a useful fix for a campaign that was priced before the tariff changes. For a new campaign, it is cleaner to price the expected duty in from the start, so backers see one honest number.
+
+**Compare before you choose.** Our post on [Kickstarter's Pledge Manager vs BackerKit](kickstarter-pledge-manager-vs-backerkit.html) sets the fees and tax tools side by side.
 
 **Fees on shipping.** Shipping collected through pledges counts toward your total funds, so creator guides note that Kickstarter's **5% platform fee and payment processing fees** apply to it. Price for that too.
 

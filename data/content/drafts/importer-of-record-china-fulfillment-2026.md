@@ -15,7 +15,7 @@ audience: shopify
 geo: global
 content_type: blog_post
 author: Noel Murphy
-last_updated: 2026-10-03
+last_updated: 2026-12-30
 images:
   hero: /images/blog/importer-of-record-china-fulfillment-2026.webp
   hero_alt: "A warehouse worker in Shenzhen handing a sealed carton and its commercial invoice to a courier at the dispatch door, the point where the shipment leaves the warehouse's hands"
@@ -44,7 +44,7 @@ og_image: /images/blog/importer-of-record-china-fulfillment-2026.webp
     }
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.china-fulfillment.com/importer-of-record-china-fulfillment-2026.html"
@@ -102,7 +102,7 @@ og_image: /images/blog/importer-of-record-china-fulfillment-2026.webp
       "name": "Who pays tax and duty on parcels under 135 pounds into the UK?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For consignments of 135 pounds or less sold to UK consumers, the overseas seller charges UK VAT at checkout and accounts for it to HMRC, or the online marketplace does where one is involved. Those consignments currently pay no customs duty. The UK government intends to remove that duty relief by March 2029 at the latest, with online sellers and marketplaces becoming liable for the duty."
+        "text": "For consignments of 135 pounds or less sold to UK consumers, the overseas seller charges UK VAT at checkout and accounts for it to HMRC, or the online marketplace does where one is involved. Those consignments currently pay no customs duty. The UK government intends to remove that duty relief by October 2028 at the latest, with online sellers and marketplaces becoming liable for the duty."
       }
     }
   ]
@@ -177,7 +177,7 @@ The UK already puts much of the burden on the seller.
 
 **Above £135**, import VAT and any duty are collected at the border in the usual way, and under DDP that falls to you.
 
-**That duty relief is going.** The UK government intends to remove the customs duty relief on consignments under £135 **by March 2029 at the latest**, with online sellers and marketplaces becoming liable for the duty. If you sell into the UK on the assumption that small parcels pay no duty, that assumption has a date on it. Our [China to UK fulfilment guide](china-to-uk-fulfilment-shopify.html) covers the current position in full.
+**That duty relief is going.** The UK government intends to remove the customs duty relief on consignments under £135 **by October 2028 at the latest**, with online sellers and marketplaces becoming liable for the duty. If you sell into the UK on the assumption that small parcels pay no duty, that assumption has a date on it. Our [China to UK fulfilment guide](china-to-uk-fulfilment-shopify.html) covers the current position in full.
 
 ## Side by side
 
@@ -185,7 +185,7 @@ The UK already puts much of the burden on the seller.
 |---|---|---|---|
 | **United States** | You, or a licensed broker you designate | Importer number, bond for formal entries | Form 5106 enforcement since 18 Sep 2026 |
 | **European Union** | The consumer on low-value IOSS parcels; you on higher value DDP | EU EORI and an indirect representative if you are the importer | You or the platform become importer, e-commerce changes from 1 Jul 2028 |
-| **United Kingdom** | You collect VAT under £135; you are importer above it | HMRC VAT registration | Duty relief under £135 removed by Mar 2029 |
+| **United Kingdom** | You collect VAT under £135; you are importer above it | HMRC VAT registration | Duty relief under £135 removed by Oct 2028 |
 
 ## The cheap DDP quote that should worry you
 

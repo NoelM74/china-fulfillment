@@ -277,3 +277,29 @@ page("infographic-valentines-2027-dispatch-dates",
      "<div class='title'>Valentine's Day 2027: ship by</div><div class='fill'>" + rows + "</div>"
      "<div class='foot nv'>Warehouse closed 6&ndash;14 Feb<div class='small'>Chinese New Year. Orders placed then ship from Mon 15 February.</div></div>")
 
+
+# ---------------------------------------------------------------------------
+# January 2027 round (30 Dec 2026).
+# ---------------------------------------------------------------------------
+
+# 11. China tariff rate, January 2027 ---------------------------------------
+# $40 customs value, 0% MFN. Now: China list rate + 12.5% forced labor duty.
+# Proposed (USTR, 3 Dec 2026): up to 20%, net of the 12.5%, so list rate + 20%.
+trows = [
+    ("No China list", "12.5%", "$5", "$8"),
+    ("List 4A", "7.5% + 12.5% = 20%", "$8", "$11"),
+    ("Lists 1 to 3", "25% + 12.5% = 37.5%", "$15", "$18"),
+]
+rows = ""
+for lbl, rate, now, prop in trows:
+    rows += ("<div class='card' style='padding:18px 32px;justify-content:space-between'>"
+             "<div style='flex:1'><div class='lbl' style='font-size:46px'>%s</div><div class='small' style='font-size:30px'>%s</div></div>"
+             "<div style='text-align:center;width:190px'><div class='small' style='margin:0'>Now</div><div class='lbl' style='font-size:78px'>%s</div></div>"
+             "<div style='text-align:center;width:210px'><div class='small' style='margin:0'>If adopted</div><div class='lbl' style='font-size:78px;color:%s'>%s</div></div></div>"
+             % (lbl, rate, now, ORANGE, prop))
+page("infographic-china-tariff-rate-2027",
+     "<div class='title'>US duty on a $40 product from China</div><div class='fill'>" + rows + "</div>"
+     "<div class='card or' style='flex-direction:column;align-items:flex-start;gap:4px;padding:26px 34px'>"
+     "<div class='lbl' style='font-size:42px'>Proposed, not in force</div>"
+     "<div class='sub' style='font-size:32px'>Up to 20%, with the 12.5% duty counted inside it. Hearings start 25 January 2027.</div></div>"
+     "<div class='foot nv'>No duty-free parcels<div class='small'>Assumes a 0% MFN rate; add your product's own. Rates as at 30 December 2026.</div></div>")
