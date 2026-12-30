@@ -4,7 +4,7 @@ Static HTML source for china-fulfillment.com. Read `README.md` for the build and
 
 - **Production** (www.china-fulfillment.com) is an IIS/ASP.NET CMS. It is **not** deployed from this repo. Noel's team copies changes in by hand, working from `CMS-UPDATE-CHECKLIST.md`.
 - **Dev site** (https://china-fulfillment.borufashions.workers.dev/) builds from `main` automatically. It is noindexed (`_headers`), and `.assetsignore` keeps repo internals off it.
-- **Branch:** `claude/blog-serp-keyword-analysis-j26pym`. Each batch goes PR → Vercel check passes → merge → sync the branch with main.
+- **Branch:** `claude/blog-serp-keyword-analysis-j26pym`. Each batch goes PR → Cloudflare check ("Workers Builds: china-fulfillment") passes → merge → sync the branch with main. Vercel was removed (Noel, 30 Dec 2026).
 - **Generated pages:** blog posts come from `data/content/drafts/*.md` via `scripts/build_blog.py` (template: `news-shopify-fulfillment-china.html`). The three freight pages come from `scripts/build_freight_pages.py` (template: `our-pricing.html`). Edit the source, not only the built HTML, or the next build reverts it.
 
 # Compact instructions
