@@ -153,6 +153,8 @@ Both waves reward the same behaviour: book early. Cargo handed over before the m
 
 This is the same discipline that protects [Q4 peak season](/q4-peak-season-fulfillment-from-china-2026.html); Chinese New Year is simply the next test of it.
 
+For normal delivery times by market, see our posts on shipping from China to [the UK](/shipping-from-china-to-uk-2027.html), [Australia](/shipping-from-china-to-australia-2027.html), [Canada](/shipping-from-china-to-canada-2027.html), [Germany](/shipping-from-china-to-germany-2027.html) and [the USA](/shipping-from-china-to-usa-d2c-2027.html).
+
 ## The bottom line
 
 Chinese New Year 2027 is not a surprise. It falls on 6 February, it disrupts production and freight for six to eight weeks, and the sellers who confirm production by early December, book freight by mid-January, and hold a proper forward buffer keep selling right through it while everyone else waits for China to reopen. [Tell us what is coming and we'll get it booked before the window closes](/Contact-Us.html).

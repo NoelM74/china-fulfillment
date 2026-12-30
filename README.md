@@ -109,7 +109,7 @@ Targets: **0 AA failures at 375px**, no horizontal scroll at 375px, valid JSON-L
 
 **The live site is not served from this repository.** As at 31 August 2026, `china-fulfillment.com` responds from `Microsoft-IIS/7.5` with `X-Powered-By: ASP.NET`, and serves a homepage and `sitemap.xml` that do not match `main`.
 
-Cloudflare Workers and Vercel checks both run on pull requests, but neither appears to serve the production domain. Anything merged here reaches git only. Publishing to the live site is a separate, currently manual, step.
+The Cloudflare Workers check runs on pull requests and builds the dev site. It does not serve the production domain. Anything merged here reaches git only. Publishing to the live site is a separate, currently manual, step.
 
 Resolve this before treating a merge as a publish.
 

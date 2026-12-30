@@ -106,6 +106,33 @@ og_image: /images/blog/kickstarter-pledge-manager-vs-backerkit.webp
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.china-fulfillment.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.china-fulfillment.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kickstarter Pledge Manager vs BackerKit in 2027: Fees, VAT, Tariffs and Shipping",
+      "item": "https://www.china-fulfillment.com/kickstarter-pledge-manager-vs-backerkit.html"
+    }
+  ]
+}
+</script>
+
 # Kickstarter Pledge Manager vs BackerKit in 2027: Fees, VAT, Tariffs and Shipping
 
 ![Players' hands placing coloured tiles during a board game, the kind of multi-part reward a pledge manager and a fulfilment warehouse have to get right](/images/blog/kickstarter-pledge-manager-vs-backerkit.webp)
@@ -116,7 +143,7 @@ After a campaign ends, you still need every backer's address, choices, add-ons, 
 
 We don't sell a pledge manager. We receive their exports and ship the rewards, so this comparison ends with what the warehouse needs.
 
-## Fees compared
+## How do the fees compare?
 
 | | Kickstarter Pledge Manager | BackerKit | PledgeBox |
 |---|---|---|---|
@@ -141,6 +168,8 @@ Take a campaign that raised **$50,000** and collects another **$10,000** in add-
 | Kickstarter Pledge Manager | $0 extra | $500 (5%) | **$500** |
 | BackerKit | About $1,000 (2%, reported) | $350 (3.5%) | **About $1,350** |
 | PledgeBox | $0 | $300 (3%) | **$300** |
+
+![Pledge manager fees on a campaign that raised 50,000 dollars and collects 10,000 dollars more in add-ons and shipping: PledgeBox 300 dollars, Kickstarter Pledge Manager 500 dollars, BackerKit about 1,350 dollars, all before card processing](/images/blog/infographic-pledge-manager-fees-2027.webp)
 
 This leaves out card processing, tax and Kickstarter's original 5% on the campaign, which you pay either way. The gap changes with your numbers. The more you raised and the less you collect afterwards, the more a campaign fee weighs.
 

@@ -157,7 +157,7 @@ Here is an example parcel with a declared value of $25, for a product with a 5% 
 | Section 301 forced labor duty | 12.5% | $3.13 |
 | **Total duty** | **25%** | **$6.26** |
 
-That is a quarter of the declared value, before fees and shipping. Your own rates depend on the HTS code, and our [Section 301 forced labor guide](section-301-forced-labor-tariff-china-2026.html) explains what stacks and what is exempt.
+That is a quarter of the declared value, before fees and shipping. Your own rates depend on the HTS code, and our [Section 301 forced labor guide](section-301-forced-labor-tariff-china-2026.html) explains what stacks and what is exempt, and our [China tariff rate post](china-tariff-rate-2027.html) covers the higher rate proposed for 2027.
 
 ![What a D2C parcel from China to the US pays in late 2026: the MFN duty rate, any Section 301 list duty, and the 12.5% Section 301 forced labor duty, plus fees. The IEEPA tariffs stopped on 24 February 2026 and de minimis is still suspended. From 20 January 2027 China-origin postal parcels need Entry Type 13](/images/blog/infographic-us-d2c-parcel-duty-2027.webp)
 

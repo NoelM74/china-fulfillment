@@ -1,7 +1,7 @@
 ---
 title: "China Tariff Rate in January 2027: What You Pay Now and What Could Change"
 seo_title: "China Tariff Rate January 2027: What You Pay Now"
-meta_description: "The US tariff on goods from China in January 2027: the three layers you pay, worked examples per parcel, the proposed 20% rate, and whether de minimis returns."
+meta_description: "The China tariff rate in January 2027: the three duty layers, worked examples per order, the proposed 20% rate, and whether de minimis is coming back."
 slug: china-tariff-rate-2027
 target_keyword: china tariff rate
 secondary_keywords:
@@ -106,6 +106,33 @@ og_image: /images/blog/china-tariff-rate-2027.webp
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.china-fulfillment.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.china-fulfillment.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "China Tariff Rate in January 2027: What You Pay Now and What Could Change",
+      "item": "https://www.china-fulfillment.com/china-tariff-rate-2027.html"
+    }
+  ]
+}
+</script>
+
 # China Tariff Rate in January 2027: What You Pay Now and What Could Change
 
 ![A container ship unloading under cranes at the Port of Long Beach in California, where goods from China enter the United States](/images/blog/china-tariff-rate-2027.webp)
@@ -116,7 +143,7 @@ Search for the China tariff rate and you will find 12.5%, 20%, 37.5% and higher.
 
 This post shows what a D2C brand shipping from China pays in January 2027, how to work it out for your product, and what could change next.
 
-## The three layers you pay
+## What is the China tariff rate today?
 
 | Layer | Rate | Applies to |
 |---|---|---|
@@ -144,7 +171,7 @@ The same $40 product can owe $5 or $15 depending on its code. That is why classi
 
 ![US duty on a 40 dollar product from China in January 2027, assuming a 0% MFN rate: 5 dollars if it is on no China list, 8 dollars on List 4A and 15 dollars on Lists 1 to 3. If the proposed 20% rate is adopted in full, those become 8, 11 and 18 dollars](/images/blog/infographic-china-tariff-rate-2027.webp)
 
-## How to work out your own rate
+## How to calculate the tariff on your product
 
 1. **Find the full 10-digit HTS code.** A general description is not enough. Our [HS code guide](hs-code-classification-tariff-engineering.html) explains how.
 2. **Look up the MFN rate** in the official [Harmonized Tariff Schedule](https://hts.usitc.gov/).

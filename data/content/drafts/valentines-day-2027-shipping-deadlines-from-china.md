@@ -180,13 +180,13 @@ Our warehouse is **closed from Saturday 6 February to Sunday 14 February 2027** 
 
 **United States.** Duty applies to every parcel. Ship DDP and price the duty in.
 
-**United Kingdom.** For orders of £135 or less, UK VAT is charged at checkout, so the parcel carries no doorstep bill. See our [UK fulfilment guide](china-to-uk-fulfilment-shopify.html).
+**United Kingdom.** For orders of £135 or less, UK VAT is charged at checkout, so the parcel carries no doorstep bill. See our post on [shipping from China to the UK](shipping-from-china-to-uk-2027.html).
 
 **European Union.** Since 1 July 2026 the EU charges a flat €3 per item category on low-value parcels, alongside VAT collected through IOSS. See our [EU de minimis guide](eu-de-minimis-2026-customs-duty-guide.html).
 
 **Canada.** Goods from China are duty and tax free only up to CAD$20, so most gifts are dutiable and taxable. Ship DDP. See our [Canada guide](china-to-canada-fulfillment-2026.html).
 
-**Australia.** For orders of A$1,000 or less, GST is collected at checkout by a GST-registered seller or marketplace. See our [Australia guide](china-to-australia-fulfillment-2026.html).
+**Australia.** For orders of A$1,000 or less, GST is collected at checkout by a GST-registered seller or marketplace. See our post on [shipping from China to Australia](shipping-from-china-to-australia-2027.html).
 
 ## Where we sit in this
 

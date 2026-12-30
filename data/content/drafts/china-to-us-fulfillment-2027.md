@@ -146,7 +146,7 @@ So every parcel from China pays up to three layers of duty:
 2. **Any Section 301 list duty**, from 7.5% to 100% depending on the list
 3. **The 12.5% Section 301 forced labor duty**, in force since 24 July 2026, unless the product is exempt
 
-The IEEPA tariffs that applied for most of 2025 stopped on 24 February 2026, and duty paid under them is being refunded to importers of record. Our [IEEPA refund guide](ieepa-tariff-refunds-china-sellers-2026.html) covers who gets that money.
+The IEEPA tariffs that applied for most of 2025 stopped on 24 February 2026, and duty paid under them is being refunded to importers of record. Our [IEEPA refund guide](ieepa-tariff-refunds-china-sellers-2026.html) covers who gets that money. For today's rates and what may change, see [the China tariff rate in 2027](china-tariff-rate-2027.html).
 
 From **20 January 2027**, China-origin parcels sent by post must use CBP's new Entry Type 13 or a formal entry. Express courier parcels are not affected by that change.
 

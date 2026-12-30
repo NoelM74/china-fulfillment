@@ -303,3 +303,22 @@ page("infographic-china-tariff-rate-2027",
      "<div class='lbl' style='font-size:42px'>Proposed, not in force</div>"
      "<div class='sub' style='font-size:32px'>Up to 20%, with the 12.5% duty counted inside it. Hearings start 25 January 2027.</div></div>"
      "<div class='foot nv'>No duty-free parcels<div class='small'>Assumes a 0% MFN rate; add your product's own. Rates as at 30 December 2026.</div></div>")
+
+# 12. Pledge manager fees, worked example -----------------------------------
+# $50,000 raised, $10,000 collected afterwards. Kickstarter 5%, PledgeBox 3%
+# (own pages, Dec 2026). BackerKit 3.5% (own page) + 2% campaign fee (reported).
+frows = [
+    ("PledgeBox", "0% on funds raised + 3% on extras", "$300"),
+    ("Kickstarter", "Pledge Manager: 5% on extras", "$500"),
+    ("BackerKit", "About 2% on funds raised* + 3.5% on extras", "~$1,350"),
+]
+rows = ""
+for lbl, note, fee in frows:
+    rows += ("<div class='card' style='padding:18px 32px;justify-content:space-between'>"
+             "<div style='flex:1'><div class='lbl nc' style='font-size:54px'>%s</div><div class='small' style='font-size:30px'>%s</div></div>"
+             "<div class='lbl nc' style='font-size:84px;color:%s;white-space:nowrap'>%s</div></div>" % (lbl, note, ORANGE, fee))
+page("infographic-pledge-manager-fees-2027",
+     "<div class='title'>Pledge manager fees compared</div>"
+     "<div class='card nv' style='padding:24px 34px'><div class='sub' style='font-size:36px;margin:0'>Example: $50,000 raised, then $10,000 more in add-ons and shipping</div></div>"
+     "<div class='fill'>" + rows + "</div>"
+     "<div class='foot or'>Card processing is extra<div class='small'>*Campaign fee reported by an independent guide; ask BackerKit for a quote. December 2026.</div></div>")
